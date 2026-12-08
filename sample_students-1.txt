@@ -1,0 +1,5 @@
+101|Asha|CSE|88.5
+102|Ravi|ECE|72.0
+103|Meena|CSE|91.0
+104|Karthik|MECH|65.5
+105|Divya|IT|79.0
